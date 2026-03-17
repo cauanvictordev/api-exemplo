@@ -1,0 +1,14 @@
+{
+  "name": "api-exemplo",
+  "version": "1.0.0",
+  "description": "Minha primeira API com Express",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch ./src/server.js",
+    "start": "node ./src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
